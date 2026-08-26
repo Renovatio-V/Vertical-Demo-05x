@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vertical Expression — Agencia Creativa de Publicidad</title>
+<meta name="description" content="Vertical Expression es una agencia de publicidad y diseño: creamos marcas, campañas y productos personalizados con identidad propia.">
+
+<!-- Favicon (inline SVG monogram) -->
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='18' fill='%231A1030'/%3E%3Cpath d='M28 22 L50 78 L72 22' stroke='%23D6FF3F' stroke-width='10' fill='none' stroke-linecap='square'/%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Work+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Loading blinds intro -->
+<div class="blinds" id="blinds" aria-hidden="true">
+  <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+</div>
+
+<!-- ===== HEADER ===== -->
+<header class="site-header" id="siteHeader">
+  <a href="#inicio" class="logo" aria-label="Vertical Expression — Inicio">
+    <svg class="logo__mark" viewBox="0 0 100 100" width="40" height="40" aria-hidden="true">
+      <rect width="100" height="100" rx="20" fill="none"/>
+      <path d="M22 18 L50 84 L78 18" stroke="currentColor" stroke-width="11" fill="none" stroke-linecap="square"/>
+      <rect x="46" y="0" width="8" height="34" fill="currentColor"/>
+    </svg>
+    <span class="logo__text">
+      <span class="logo__title">Vertical<br>Expression</span>
+      <span class="logo__tag">Agencia Creativa</span>
+    </span>
+  </a>
+
+  <nav class="main-nav" id="mainNav">
+    <a href="#que-hacemos" data-nav>Qué hacemos</a>
+    <a href="#productos" data-nav>Productos</a>
+    <a href="#proyectos" data-nav>Proyectos</a>
+    <a href="#contacto" data-nav>Contacto</a>
+    <a href="#contacto" class="btn btn--small btn--accent">Cotizar ahora</a>
+  </nav>
+
+  <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+
+<!-- ===== VERTICAL RAIL NAV (signature navigation element) ===== -->
+<nav class="rail" id="rail" aria-label="Navegación de secciones">
+  <div class="rail__line" aria-hidden="true"><span class="rail__progress" id="railProgress"></span></div>
+  <ul>
+    <li><a href="#inicio" data-rail data-label="Inicio" class="is-active">01</a></li>
+    <li><a href="#que-hacemos" data-rail data-label="Qué hacemos">02</a></li>
+    <li><a href="#productos" data-rail data-label="Productos">03</a></li>
+    <li><a href="#proyectos" data-rail data-label="Proyectos">04</a></li>
+    <li><a href="#contacto" data-rail data-label="Contacto">05</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <!-- ===== HERO ===== -->
+  <section id="inicio" class="hero">
+    <div class="hero__bg" aria-hidden="true">
+      <div class="hero__bar hero__bar--1"></div>
+      <div class="hero__bar hero__bar--2"></div>
+      <div class="hero__bar hero__bar--3"></div>
+    </div>
+    <div class="hero__content">
+      <p class="eyebrow" data-reveal>Agencia de publicidad &amp; diseño</p>
+      <h1 class="hero__title">
+        <span class="line" data-reveal>Tu marca,</span>
+        <span class="line line--accent" data-reveal>de pie.</span>
+      </h1>
+      <p class="hero__lead" data-reveal>
+        Convertimos ideas en identidad, campañas que se notan y productos
+        que la gente quiere tocar. Diseño con dirección — de arriba hacia abajo.
+      </p>
+      <div class="hero__actions" data-reveal>
+        <a href="#contacto" class="btn btn--accent btn--lg">Empezar un proyecto</a>
+        <a href="#proyectos" class="btn btn--ghost btn--lg">Ver proyectos ↓</a>
+      </div>
+    </div>
+    <div class="hero__marquee" aria-hidden="true">
+      <div class="hero__marquee-track">
+        <span>DISEÑO</span><span>·</span><span>ESTRATEGIA</span><span>·</span><span>CAMPAÑAS</span><span>·</span><span>PRODUCCIÓN</span><span>·</span><span>MARCA</span><span>·</span>
+        <span>DISEÑO</span><span>·</span><span>ESTRATEGIA</span><span>·</span><span>CAMPAÑAS</span><span>·</span><span>PRODUCCIÓN</span><span>·</span><span>MARCA</span><span>·</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== QUÉ HACEMOS ===== -->
+  <section id="que-hacemos" class="section section--dark">
+    <div class="section__head">
+      <p class="eyebrow" data-reveal>¿Qué hacemos?</p>
+      <h2 class="section__title" data-reveal>Le damos forma a lo que tu marca quiere decir</h2>
+      <p class="section__lead" data-reveal>
+        Una agencia de publicidad no vende anuncios: construye la manera en que una empresa
+        aparece en el mundo. Pensamos la estrategia, diseñamos la identidad, escribimos el mensaje,
+        y lo llevamos a cada superficie posible — de una pantalla a una caja de producto, de una
+        valla a una camiseta. Todo conectado, todo con el mismo pulso.
+      </p>
+    </div>
+
+    <div class="capabilities" data-reveal>
+      <article class="capability">
+        <svg class="capability__icon" viewBox="0 0 48 48" fill="none"><path d="M24 4v18M24 22l14 8M24 22 10 30" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="24" cy="4" r="4" fill="currentColor"/><circle cx="38" cy="30" r="4" fill="currentColor"/><circle cx="10" cy="30" r="4" fill="currentColor"/><path d="M24 44a10 10 0 100-20 10 10 0 000 20z" stroke="currentColor" stroke-width="3"/></svg>
+        <h3>Estrategia de marca</h3>
+        <p>Definimos quién eres, a quién le hablas y por qué deberían elegirte a ti. La base de todo lo demás.</p>
+      </article>
+      <article class="capability">
+        <svg class="capability__icon" viewBox="0 0 48 48" fill="none"><rect x="6" y="6" width="36" height="36" rx="4" stroke="currentColor" stroke-width="3"/><path d="M6 30l10-10 8 8 8-12 10 14" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17" cy="16" r="3" fill="currentColor"/></svg>
+        <h3>Identidad visual</h3>
+        <p>Logotipo, color, tipografía y sistema gráfico: una cara reconocible en cualquier formato.</p>
+      </article>
+      <article class="capability">
+        <svg class="capability__icon" viewBox="0 0 48 48" fill="none"><path d="M6 14h36M6 24h36M6 34h20" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><circle cx="40" cy="34" r="5" stroke="currentColor" stroke-width="3"/></svg>
+        <h3>Campañas publicitarias</h3>
+        <p>Ideas que interrumpen el scroll: digital, impresas, exteriores o todo junto, con un mismo hilo narrativo.</p>
+      </article>
+      <article class="capability">
+        <svg class="capability__icon" viewBox="0 0 48 48" fill="none"><rect x="8" y="10" width="32" height="24" rx="2" stroke="currentColor" stroke-width="3"/><path d="M8 30l9-9 7 6 9-11 7 9" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M18 40h12" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+        <h3>Contenido &amp; producción</h3>
+        <p>Fotografía, video, copy y piezas gráficas listas para publicar, imprimir o proyectar.</p>
+      </article>
+      <article class="capability">
+        <svg class="capability__icon" viewBox="0 0 48 48" fill="none"><path d="M24 4 6 14v20l18 10 18-10V14L24 4z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/><path d="M6 14l18 10 18-10M24 24v20" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>
+        <h3>Producto &amp; merchandising</h3>
+        <p>Objetos de marca personalizados, empaques y material POP, producidos por volumen para empresas.</p>
+      </article>
+      <article class="capability">
+        <svg class="capability__icon" viewBox="0 0 48 48" fill="none"><path d="M24 44s-16-9.5-16-22a10 10 0 0116-8 10 10 0 0116 8c0 12.5-16 22-16 22z" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/></svg>
+        <h3>Acompañamiento</h3>
+        <p>No entregamos un archivo y desaparecemos: seguimos la marca en el tiempo, midiendo y ajustando.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== PRODUCTOS ===== -->
+  <section id="productos" class="section">
+    <div class="section__head">
+      <p class="eyebrow" data-reveal>Catálogo &amp; producción</p>
+      <h2 class="section__title" data-reveal>Productos personalizados, hechos para tu marca</h2>
+      <p class="section__lead" data-reveal>
+        Diseñamos y producimos piezas físicas con tu identidad — para tu equipo, tu tienda o tu próximo evento.
+        Elige, personaliza y arma tu pedido: te escribimos por WhatsApp para confirmar cantidades y precio.
+      </p>
+    </div>
+
+    <div class="products" id="productGrid" data-reveal>
+      <!-- product cards injected by JS from PRODUCTS data, see js/script.js -->
+    </div>
+
+    <div class="bulk-cta" data-reveal>
+      <div class="bulk-cta__text">
+        <h3>¿Necesitas grandes cantidades?</h3>
+        <p>Para empresas, eventos o dotaciones completas: producción por volumen con precios escalonados
+          y un solo punto de contacto para todo el proceso.</p>
+      </div>
+      <a href="#" class="btn btn--accent btn--lg" id="bulkQuoteBtn">Cotizar pedido corporativo</a>
+    </div>
+
+    <!-- Floating quote cart -->
+    <div class="quote-cart" id="quoteCart">
+      <button class="quote-cart__toggle" id="quoteCartToggle" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M3 4h2l2.6 12.2A2 2 0 009.5 18h7.9a2 2 0 002-1.6L21 8H6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="21" r="1.5" fill="currentColor"/><circle cx="18" cy="21" r="1.5" fill="currentColor"/></svg>
+        <span>Mi pedido</span>
+        <span class="quote-cart__count" id="quoteCartCount">0</span>
+      </button>
+      <div class="quote-cart__panel" id="quoteCartPanel">
+        <h4>Tu pedido</h4>
+        <ul id="quoteCartList" class="quote-cart__list"></ul>
+        <p class="quote-cart__empty" id="quoteCartEmpty">Aún no has agregado productos.</p>
+        <a href="#" id="quoteCartSend" class="btn btn--accent btn--full">Enviar por WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROYECTOS ===== -->
+  <section id="proyectos" class="section section--dark">
+    <div class="section__head">
+      <p class="eyebrow" data-reveal>Trabajo realizado</p>
+      <h2 class="section__title" data-reveal>Proyectos que ya están en el mundo</h2>
+      <p class="section__lead" data-reveal>
+        Una muestra de piezas, campañas y productos entregados. Reemplaza estas fichas por tus propias
+        fotos en <code>assets/proyectos/</code> — mira el <code>README.md</code> para el paso a paso.
+      </p>
+    </div>
+
+    <div class="gallery" id="galleryGrid" data-reveal>
+      <!-- gallery cards injected by JS -->
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section id="contacto" class="section section--contact">
+    <div class="section__head">
+      <p class="eyebrow" data-reveal>Hablemos</p>
+      <h2 class="section__title" data-reveal>Cuéntanos qué necesitas</h2>
+      <p class="section__lead" data-reveal>
+        Escribe los detalles de tu proyecto o pedido. Al enviar, abrimos WhatsApp con tu mensaje
+        listo para confirmar — sin formularios perdidos ni respuestas tardías.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+      <form class="contact-form" id="contactForm" data-reveal>
+        <div class="field">
+          <label for="cf-name">Nombre</label>
+          <input type="text" id="cf-name" name="name" required placeholder="Tu nombre completo">
+        </div>
+        <div class="field">
+          <label for="cf-company">Empresa <span>(opcional)</span></label>
+          <input type="text" id="cf-company" name="company" placeholder="Nombre de tu empresa">
+        </div>
+        <div class="field">
+          <label for="cf-type">¿Qué necesitas?</label>
+          <select id="cf-type" name="type">
+            <option value="Identidad de marca">Identidad de marca</option>
+            <option value="Campaña publicitaria">Campaña publicitaria</option>
+            <option value="Producto personalizado">Producto personalizado</option>
+            <option value="Pedido corporativo por volumen">Pedido corporativo por volumen</option>
+            <option value="Otro">Otro</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="cf-message">Mensaje</label>
+          <textarea id="cf-message" name="message" rows="4" required placeholder="Cuéntanos sobre tu proyecto, cantidades aproximadas, fechas..."></textarea>
+        </div>
+        <button type="submit" class="btn btn--accent btn--lg btn--full">
+          Enviar por WhatsApp
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.87.5 3.62 1.44 5.13L2 22l5.13-1.55a9.86 9.86 0 004.91 1.3h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.06a8.1 8.1 0 01-4.14-1.14l-.3-.18-3.09.93.93-3.02-.19-.31a8.12 8.12 0 01-1.24-4.34c0-4.49 3.66-8.15 8.16-8.15 4.49 0 8.15 3.66 8.15 8.15 0 4.5-3.66 8.06-8.28 8.06zm4.47-6.1c-.24-.12-1.45-.71-1.67-.8-.22-.08-.39-.12-.55.12-.16.24-.63.8-.78.96-.14.16-.28.18-.53.06-.24-.12-1.03-.38-1.96-1.21-.72-.64-1.21-1.44-1.35-1.68-.14-.24-.01-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.55-1.32-.75-1.81-.2-.48-.4-.41-.55-.42-.14-.01-.3-.01-.46-.01a.9.9 0 00-.65.3c-.22.24-.85.83-.85 2.03 0 1.2.87 2.36 1 2.52.12.16 1.7 2.6 4.13 3.64.58.25 1.03.4 1.38.51.58.18 1.11.16 1.53.1.47-.07 1.45-.59 1.65-1.16.2-.57.2-1.06.14-1.16-.06-.1-.22-.16-.46-.28z"/></svg>
+        </button>
+        <p class="form-note">Al enviar, se abrirá WhatsApp con tu mensaje pre-escrito para confirmar.</p>
+      </form>
+
+      <div class="contact-side" data-reveal>
+        <a class="contact-card" id="whatsappDirect" href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.87.5 3.62 1.44 5.13L2 22l5.13-1.55a9.86 9.86 0 004.91 1.3h.01c5.46 0 9.91-4.45 9.91-9.91S17.5 2 12.04 2zm0 18.06a8.1 8.1 0 01-4.14-1.14l-.3-.18-3.09.93.93-3.02-.19-.31a8.12 8.12 0 01-1.24-4.34c0-4.49 3.66-8.15 8.16-8.15 4.49 0 8.15 3.66 8.15 8.15 0 4.5-3.66 8.06-8.28 8.06z"/></svg>
+          <div>
+            <strong>Escríbenos directo</strong>
+            <span id="whatsappNumberLabel">+57 300 000 0000</span>
+          </div>
+        </a>
+
+        <div class="contact-card contact-card--static">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 21s-7-6.5-7-11.5A7 7 0 0112 2a7 7 0 017 7.5C19 14.5 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <div>
+            <strong>Visítanos</strong>
+            <span id="addressLabel">Calle 100 # 15-20, Bogotá, Colombia</span>
+          </div>
+        </div>
+
+        <div class="contact-card contact-card--static">
+          <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M3 9h18M8 2v4M16 2v4"/></svg>
+          <div>
+            <strong>Horario</strong>
+            <span>Lunes a viernes, 8:00 a.m. – 6:00 p.m.</span>
+          </div>
+        </div>
+
+        <div class="map-frame">
+          <iframe
+            id="mapFrame"
+            title="Ubicación de Vertical Expression"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-74.0721%2C4.6870%2C-74.0521%2C4.7070&layer=mapnik&marker=4.6970%2C-74.0621">
+          </iframe>
+          <a id="mapLink" href="https://www.openstreetmap.org/?mlat=4.6970&mlon=-74.0621#map=15/4.6970/-74.0621" target="_blank" rel="noopener" class="map-frame__link">Ver mapa completo ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="site-footer__top">
+    <a href="#inicio" class="logo logo--footer">
+      <svg class="logo__mark" viewBox="0 0 100 100" width="32" height="32" aria-hidden="true">
+        <path d="M22 18 L50 84 L78 18" stroke="currentColor" stroke-width="11" fill="none" stroke-linecap="square"/>
+        <rect x="46" y="0" width="8" height="34" fill="currentColor"/>
+      </svg>
+      <span class="logo__title">Vertical Expression</span>
+    </a>
+    <nav class="footer-nav">
+      <a href="#que-hacemos">Qué hacemos</a>
+      <a href="#productos">Productos</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a href="#" id="footerWhatsapp" class="btn btn--ghost" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+  <div class="site-footer__bottom">
+    <span>© <span id="year"></span> Vertical Expression. Todos los derechos reservados.</span>
+    <span>Diseño &amp; código con dirección vertical.</span>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Volver arriba">↑</button>
+
+<script src="js/script.js"></script>
+</body>
+</html>
